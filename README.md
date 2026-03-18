@@ -1,5 +1,4 @@
 # Portfolio
-![OscarHernandez-portfolio](https://github.com/user-attachments/assets/e284a42b-15c5-495c-99c7-ad5c1eb3bbe7)
 ![Deploy Status](https://img.shields.io/badge/Deploy-Vercel-black?style=flat&logo=vercel)
 
 ---
@@ -73,4 +72,4 @@ npm run dev
 > **Important Notice:**  
 > This project is licensed under the [MIT License](https://opensource.org/licenses/mit).  
 > According to the license terms, any redistribution (including compiled or modified versions), you **must** retain the original copyright 
-> notice and the full license text. Copyright © 2026 Oscar Hernandez. All rights reserved.
+> notice and the full license text. Copyright © 2026 Amit Kumar Singh. All rights reserved.
